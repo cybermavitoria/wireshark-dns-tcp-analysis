@@ -19,7 +19,6 @@ As imagens deste repositório demonstram:
 - Comunicação com servidores públicos (Google DNS)
 - Alertas e notas TCP comuns em tráfego legítimo
 
-Artigo no Medium
 A análise completa e comentada está disponível em:
 https://medium.com/@vitoriacyber/an%C3%A1lise-de-tr%C3%A1fego-dns-e-tcp-em-ambiente-dom%C3%A9stico-usando-wireshark-85333f70813f?postPublishedType=initial
 
