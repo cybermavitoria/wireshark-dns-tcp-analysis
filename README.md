@@ -14,7 +14,6 @@ Ambiente
 - Ferramenta: Wireshark
 - Protocolos analisados: DNS e TCP
 
-Evidências
 As imagens deste repositório demonstram:
 - Consultas DNS do tipo PTR (Reverse DNS)
 - Comunicação com servidores públicos (Google DNS)
